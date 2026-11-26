@@ -1,0 +1,22 @@
+TOP 10 CONFIGURATIONS (lowest average AMAT over matmul naive/tiled + vecadd, cost model)
+   64 KB  128 B  1-way   AMAT 1.802  hit 0.9979
+   32 KB  128 B  4-way   AMAT 1.902  hit 0.9979
+   64 KB  128 B  2-way   AMAT 1.902  hit 0.9979
+   64 KB   64 B  1-way   AMAT 1.971  hit 0.9958
+   32 KB  128 B  8-way   AMAT 2.002  hit 0.9979
+   64 KB  128 B  4-way   AMAT 2.002  hit 0.9979
+   32 KB   64 B  4-way   AMAT 2.071  hit 0.9958
+   64 KB   64 B  2-way   AMAT 2.071  hit 0.9958
+   64 KB  128 B  8-way   AMAT 2.102  hit 0.9979
+   32 KB   64 B  8-way   AMAT 2.171  hit 0.9958
+
+KNEE (smallest cache within 10% of best AMAT): 32 KB, 4-way, 128 B blocks, AMAT 1.902, hit 0.9979
+
+BEST CONFIG PER CACHE SIZE
+    1 KB -> 4-way, 64 B blocks, AMAT 24.125, hit 0.7395
+    2 KB -> 4-way, 64 B blocks, AMAT 18.898, hit 0.8000
+    4 KB -> 4-way, 128 B blocks, AMAT 5.138, hit 0.9611
+    8 KB -> 4-way, 128 B blocks, AMAT 2.577, hit 0.9888
+   16 KB -> 4-way, 128 B blocks, AMAT 2.677, hit 0.9888
+   32 KB -> 4-way, 128 B blocks, AMAT 1.902, hit 0.9979
+   64 KB -> 1-way, 128 B blocks, AMAT 1.802, hit 0.9979

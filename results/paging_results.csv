@@ -1,0 +1,67 @@
+trace,policy,frames,page_faults
+Matmul (naive),FIFO,2,26112
+Matmul (naive),FIFO,4,21760
+Matmul (naive),FIFO,8,19584
+Matmul (naive),FIFO,12,18864
+Matmul (naive),FIFO,16,18496
+Matmul (naive),FIFO,18,208
+Matmul (naive),FIFO,20,144
+Matmul (naive),FIFO,24,96
+Matmul (naive),FIFO,32,64
+Matmul (naive),FIFO,48,48
+Matmul (naive),LRU,2,18432
+Matmul (naive),LRU,4,17424
+Matmul (naive),LRU,8,17424
+Matmul (naive),LRU,12,17424
+Matmul (naive),LRU,16,17424
+Matmul (naive),LRU,18,273
+Matmul (naive),LRU,20,48
+Matmul (naive),LRU,24,48
+Matmul (naive),LRU,32,48
+Matmul (naive),LRU,48,48
+Matmul (naive),OPT,2,17424
+Matmul (naive),OPT,4,15250
+Matmul (naive),OPT,8,10902
+Matmul (naive),OPT,12,6554
+Matmul (naive),OPT,16,2206
+Matmul (naive),OPT,18,48
+Matmul (naive),OPT,20,48
+Matmul (naive),OPT,24,48
+Matmul (naive),OPT,32,48
+Matmul (naive),OPT,48,48
+Random,FIFO,2,98431
+Random,FIFO,4,96836
+Random,FIFO,8,93609
+Random,FIFO,16,87501
+Random,FIFO,24,81200
+Random,FIFO,32,74957
+Random,FIFO,40,68593
+Random,FIFO,48,62390
+Random,FIFO,64,49951
+Random,FIFO,80,37380
+Random,FIFO,96,25047
+Random,FIFO,128,128
+Random,LRU,2,98431
+Random,LRU,4,96815
+Random,LRU,8,93585
+Random,LRU,16,87486
+Random,LRU,24,81235
+Random,LRU,32,74918
+Random,LRU,40,68608
+Random,LRU,48,62349
+Random,LRU,64,50065
+Random,LRU,80,37500
+Random,LRU,96,25026
+Random,LRU,128,128
+Random,OPT,2,91974
+Random,OPT,4,83479
+Random,OPT,8,72821
+Random,OPT,16,58960
+Random,OPT,24,49231
+Random,OPT,32,41488
+Random,OPT,40,35051
+Random,OPT,48,29559
+Random,OPT,64,20529
+Random,OPT,80,13365
+Random,OPT,96,7721
+Random,OPT,128,128
